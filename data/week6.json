@@ -119,19 +119,19 @@
   },
   "HelloJionHaeon": {
    "mgr": "donghwan",
-   "fgma": "200/455",
+   "fgma": "198/451",
    "ftma": "96/110",
    "gp": 42,
    "s": [
-    0.44,
+    0.439,
     0.873,
-    73,
-    569,
-    168,
-    141,
-    47,
-    21,
-    57
+    72,
+    564,
+    166,
+    133,
+    46,
+    20,
+    54
    ]
   },
   "Midnight": {
@@ -197,7 +197,7 @@
     601,
     226,
     131,
-    46,
+    47,
     25,
     75
    ]
@@ -214,7 +214,7 @@
     636,
     262,
     135,
-    59,
+    58,
     14,
     82
    ]
@@ -294,11 +294,11 @@
    "34-20-0"
   ],
   [
-   "DH Boyax",
+   "SUNG MIN's Fine Team",
    "33-20-1"
   ],
   [
-   "SUNG MIN's Fine Team",
+   "DH Boyax",
    "33-20-1"
   ],
   [
@@ -307,7 +307,7 @@
   ],
   [
    "HelloJionHaeon",
-   "29-24-1"
+   "28-24-2"
   ],
   [
    "Wonhwa's Wondrous Team",
@@ -339,7 +339,7 @@
   ],
   [
    "Midnight",
-   "14-39-1"
+   "14-38-2"
   ]
  ],
  "teamIds": {
@@ -633,21 +633,6 @@
   "Matas Buzelis|Ogeum tripleS 🎼⭐": 3,
   "Day'Ron Sharpe|Ogeum tripleS 🎼⭐": 4,
   "Jalen Slawson|Ogeum tripleS 🎼⭐": 2,
-  "Darryn Peterson|DH Boyax": 3,
-  "Derrick White|DH Boyax": 3,
-  "Jalen Brunson|DH Boyax": 3,
-  "Josh Hart|DH Boyax": 2,
-  "Miles Bridges|DH Boyax": 4,
-  "Cameron Johnson|DH Boyax": 3,
-  "Jaxson Hayes|DH Boyax": 1,
-  "Deni Avdija|DH Boyax": 4,
-  "Dyson Daniels|DH Boyax": 2,
-  "Moussa Diabaté|DH Boyax": 2,
-  "Alex Caruso|DH Boyax": 2,
-  "Bilal Coulibaly|DH Boyax": 2,
-  "Alperen Şengün|DH Boyax": 3,
-  "Pascal Siakam|DH Boyax": 3,
-  "Keldon Johnson|DH Boyax": 3,
   "Cam Spencer|SUNG MIN's Fine Team": 4,
   "Terrence Shannon Jr.|SUNG MIN's Fine Team": 4,
   "Scoot Henderson|SUNG MIN's Fine Team": 2,
@@ -663,6 +648,21 @@
   "Kenrich Williams|SUNG MIN's Fine Team": 2,
   "Kyle Kuzma|SUNG MIN's Fine Team": 3,
   "Meleek Thomas|SUNG MIN's Fine Team": 2,
+  "Darryn Peterson|DH Boyax": 3,
+  "Derrick White|DH Boyax": 3,
+  "Jalen Brunson|DH Boyax": 3,
+  "Josh Hart|DH Boyax": 2,
+  "Miles Bridges|DH Boyax": 4,
+  "Cameron Johnson|DH Boyax": 3,
+  "Jaxson Hayes|DH Boyax": 1,
+  "Deni Avdija|DH Boyax": 4,
+  "Dyson Daniels|DH Boyax": 2,
+  "Moussa Diabaté|DH Boyax": 2,
+  "Alex Caruso|DH Boyax": 2,
+  "Bilal Coulibaly|DH Boyax": 2,
+  "Alperen Şengün|DH Boyax": 3,
+  "Pascal Siakam|DH Boyax": 3,
+  "Keldon Johnson|DH Boyax": 3,
   "Darius Garland|Bundang H2H ❤️🍓💙": 4,
   "Jordan Poole|Bundang H2H ❤️🍓💙": 3,
   "Kevin Huerter|Bundang H2H ❤️🍓💙": 3,
@@ -816,7 +816,6 @@
   "Jaylen Brown|Midnight": 2,
   "Andrew Nembhard|Midnight": 3
  },
- "asOf": "2026-11-30 17:29",
  "collected": "2026-11-30",
  "commissioner": "Soohyup",
  "source": "yahoo-api",
@@ -829,25 +828,25 @@
   "basis": "Yahoo average_season + average_lastmonth (50/50), ESPN schedule",
   "teams": {
    "Ogeum tripleS 🎼⭐": {
-    "gp": 66,
+    "gp": 64,
     "out": [
      "Dejounte Murray",
      "Lauri Markkanen"
     ],
     "s": [
-     0.4800141995030173,
-     0.8168662674650697,
-     114,
-     953,
-     322,
-     189,
-     55,
-     50,
-     115
+     0.47562137986655895,
+     0.812878787878788,
+     103,
+     911,
+     328,
+     185,
+     54,
+     49,
+     114
     ]
    },
    "HelloJionHaeon": {
-    "gp": 57,
+    "gp": 53,
     "out": [
      "Robert Williams III",
      "LaMelo Ball",
@@ -855,19 +854,19 @@
      "Aday Mara"
     ],
     "s": [
-     0.44831099615957387,
-     0.8361272665070132,
-     123,
-     816,
-     214,
-     174,
-     56,
-     23,
-     76
+     0.44936863543788197,
+     0.8326929793922457,
+     117,
+     787,
+     209,
+     165,
+     54,
+     22,
+     69
     ]
    },
    "Bundang H2H ❤️🍓💙": {
-    "gp": 56,
+    "gp": 55,
     "out": [
      "Myles Turner",
      "Jalen Duren",
@@ -875,15 +874,15 @@
      "Tyrese Haliburton"
     ],
     "s": [
-     0.4868802106186927,
-     0.798914681941513,
+     0.4912201710941019,
+     0.8046256847230672,
      75,
-     761,
-     261,
-     221,
-     51,
+     751,
+     264,
+     190,
+     52,
      34,
-     110
+     102
     ]
    },
    "SUNG MIN's Fine Team": {
@@ -930,15 +929,15 @@
      "Zach LaVine"
     ],
     "s": [
-     0.45972247251757054,
-     0.8006108202443284,
-     108,
-     1058,
+     0.4590812290842713,
+     0.7994011976047907,
+     107,
+     1049,
      376,
-     253,
-     58,
-     34,
-     139
+     252,
+     59,
+     35,
+     136
     ]
    },
    "Jinhwan's Perfect Team": {
@@ -980,7 +979,7 @@
     ]
    },
    "sun's night night": {
-    "gp": 55,
+    "gp": 56,
     "out": [
      "Zion Williamson",
      "Norman Powell",
@@ -988,15 +987,15 @@
      "CJ McCollum"
     ],
     "s": [
-     0.4710157618213662,
-     0.7989708404802741,
-     67,
-     721,
-     283,
-     173,
-     58,
-     37,
-     96
+     0.4614780560160546,
+     0.8071476736345242,
+     69,
+     717,
+     281,
+     190,
+     63,
+     35,
+     101
     ]
    },
    "Te5Te2 daddy": {
@@ -1097,72 +1096,72 @@
     "cats": [
      {
       "c": "FG%",
-      "a": 0.4800141995030173,
-      "b": 0.44831099615957387,
+      "a": 0.47562137986655895,
+      "b": 0.44936863543788197,
       "win": "a",
       "close": false
      },
      {
       "c": "FT%",
-      "a": 0.8168662674650697,
-      "b": 0.8361272665070132,
+      "a": 0.812878787878788,
+      "b": 0.8326929793922457,
       "win": "b",
       "close": false
      },
      {
       "c": "3PTM",
-      "a": 114,
-      "b": 123,
+      "a": 103,
+      "b": 117,
       "win": "b",
       "close": false
      },
      {
       "c": "PTS",
-      "a": 953,
-      "b": 816,
+      "a": 911,
+      "b": 787,
       "win": "a",
       "close": false
      },
      {
       "c": "REB",
-      "a": 322,
-      "b": 214,
+      "a": 328,
+      "b": 209,
       "win": "a",
       "close": false
      },
      {
       "c": "AST",
-      "a": 189,
-      "b": 174,
+      "a": 185,
+      "b": 165,
       "win": "a",
       "close": false
      },
      {
       "c": "ST",
-      "a": 55,
-      "b": 56,
-      "win": "b",
+      "a": 54,
+      "b": 54,
+      "win": "t",
       "close": true
      },
      {
       "c": "BLK",
-      "a": 50,
-      "b": 23,
+      "a": 49,
+      "b": 22,
       "win": "a",
       "close": false
      },
      {
       "c": "TO",
-      "a": 115,
-      "b": 76,
+      "a": 114,
+      "b": 69,
       "win": "b",
       "close": false
      }
     ],
     "score": [
      5,
-     4,
-     0
+     3,
+     1
     ]
    },
    {
@@ -1171,14 +1170,14 @@
     "cats": [
      {
       "c": "FG%",
-      "a": 0.4868802106186927,
+      "a": 0.4912201710941019,
       "b": 0.4784857571214394,
       "win": "a",
-      "close": true
+      "close": false
      },
      {
       "c": "FT%",
-      "a": 0.798914681941513,
+      "a": 0.8046256847230672,
       "b": 0.7773625200213562,
       "win": "a",
       "close": false
@@ -1192,28 +1191,28 @@
      },
      {
       "c": "PTS",
-      "a": 761,
+      "a": 751,
       "b": 880,
       "win": "b",
       "close": false
      },
      {
       "c": "REB",
-      "a": 261,
+      "a": 264,
       "b": 301,
       "win": "b",
       "close": false
      },
      {
       "c": "AST",
-      "a": 221,
+      "a": 190,
       "b": 192,
-      "win": "a",
-      "close": false
+      "win": "b",
+      "close": true
      },
      {
       "c": "ST",
-      "a": 51,
+      "a": 52,
       "b": 49,
       "win": "a",
       "close": true
@@ -1227,15 +1226,15 @@
      },
      {
       "c": "TO",
-      "a": 110,
+      "a": 102,
       "b": 99,
       "win": "b",
-      "close": false
+      "close": true
      }
     ],
     "score": [
-     4,
-     5,
+     3,
+     6,
      0
     ]
    },
@@ -1246,28 +1245,28 @@
      {
       "c": "FG%",
       "a": 0.4778963960736547,
-      "b": 0.45972247251757054,
+      "b": 0.4590812290842713,
       "win": "a",
       "close": false
      },
      {
       "c": "FT%",
       "a": 0.7615082118898913,
-      "b": 0.8006108202443284,
+      "b": 0.7994011976047907,
       "win": "b",
       "close": false
      },
      {
       "c": "3PTM",
       "a": 87,
-      "b": 108,
+      "b": 107,
       "win": "b",
       "close": false
      },
      {
       "c": "PTS",
       "a": 919,
-      "b": 1058,
+      "b": 1049,
       "win": "b",
       "close": false
      },
@@ -1281,28 +1280,28 @@
      {
       "c": "AST",
       "a": 233,
-      "b": 253,
+      "b": 252,
       "win": "b",
       "close": false
      },
      {
       "c": "ST",
       "a": 70,
-      "b": 58,
+      "b": 59,
       "win": "a",
       "close": false
      },
      {
       "c": "BLK",
       "a": 37,
-      "b": 34,
+      "b": 35,
       "win": "a",
       "close": true
      },
      {
       "c": "TO",
       "a": 106,
-      "b": 139,
+      "b": 136,
       "win": "a",
       "close": false
      }
@@ -1393,72 +1392,72 @@
     "cats": [
      {
       "c": "FG%",
-      "a": 0.4710157618213662,
+      "a": 0.4614780560160546,
       "b": 0.48293199259063263,
       "win": "b",
       "close": false
      },
      {
       "c": "FT%",
-      "a": 0.7989708404802741,
+      "a": 0.8071476736345242,
       "b": 0.7379951980792318,
       "win": "a",
       "close": false
      },
      {
       "c": "3PTM",
-      "a": 67,
+      "a": 69,
       "b": 78,
       "win": "b",
       "close": false
      },
      {
       "c": "PTS",
-      "a": 721,
+      "a": 717,
       "b": 747,
       "win": "b",
       "close": true
      },
      {
       "c": "REB",
-      "a": 283,
+      "a": 281,
       "b": 313,
       "win": "b",
       "close": false
      },
      {
       "c": "AST",
-      "a": 173,
+      "a": 190,
       "b": 165,
       "win": "a",
-      "close": true
+      "close": false
      },
      {
       "c": "ST",
-      "a": 58,
+      "a": 63,
       "b": 52,
       "win": "a",
       "close": false
      },
      {
       "c": "BLK",
-      "a": 37,
+      "a": 35,
       "b": 39,
       "win": "b",
-      "close": true
+      "close": false
      },
      {
       "c": "TO",
-      "a": 96,
+      "a": 101,
       "b": 96,
-      "win": "t",
+      "win": "b",
       "close": true
      }
     ],
     "score": [
      3,
-     5,
-     1
+     6,
+     0
     ]
    },
    {
@@ -1610,6 +1609,5 @@
     ]
    }
   ]
- },
- "collectedLive": true
+ }
 }
