@@ -1,0 +1,256 @@
+# Week 6 player stats as counted for each fantasy team (Yahoo Fantasy API, daily rosters, active slots only). Collected 2026-11-30 13:59 KST, before Yahoo marked the week final (provisional).
+# slot,player~nbaTeam,FG%,FT%,3PTM,PTS,REB,AST,ST,BLK,TO
+#Gangseo Supersonics
+PG,Darius Acuff Jr.~SAC,.397,.909,5,65,11,18,0,0,9
+SG,Devin Booker~PHX,.436,.917,11,101,14,20,6,1,13
+G,Payton Pritchard~BOS,.286,1.000,9,33,9,15,1,0,3
+SF,Jalen Green~PHX,.426,.643,6,61,12,7,4,2,6
+PF,Domantas Sabonis~SAC,.606,.833,1,61,41,17,2,0,8
+F,Jalen Johnson~ATL,.514,.818,3,50,24,10,1,3,4
+C,Donovan Clingan~POR,.500,.538,4,41,51,11,1,11,5
+Util,De'Anthony Melton~GSW,.405,-,14,44,17,19,5,2,9
+Util,Bones Hyland~MIN,.478,1.000,7,31,8,8,0,0,6
+Util,Immanuel Quickley~TOR,.444,.857,9,55,14,34,1,0,6
+BN,Brice Sensabaugh~UTA,-,-,-,-,-,-,-,-,-
+BN,Derik Queen~NOP,.588,.286,0,22,17,4,1,2,6
+BN,Jared McCain~OKC,.310,.500,3,31,11,2,1,1,3
+BN,Anthony Davis~WAS,.571,.800,1,33,13,1,2,1,2
+IL,Zach LaVine~SAC,.471,-,2,18,6,2,0,1,1
+--,Mo Bamba~UTA,.429,-,0,6,7,2,0,2,0
+#Ogeum tripleS 🎼⭐
+PG,Nickeil Alexander-Walker~ATL,.364,1.000,5,39,6,5,2,0,3
+SG,Landry Shamet~NYK,.526,1.000,6,33,9,3,3,0,2
+G,Keyonte George~UTA,.556,.636,14,71,11,11,5,1,12
+SF,Jaden McDaniels~MIN,.554,.824,9,85,31,15,7,4,9
+PF,Peyton Watson~CLE,.409,.500,5,27,17,6,2,9,4
+F,Allen Graves~TOR,.333,.667,1,7,3,1,0,0,1
+C,Paul Reed~DET,.577,.750,3,39,17,5,4,2,3
+Util,Neemias Queta~BOS,.731,.667,0,44,33,5,2,4,11
+Util,Isaiah Stewart~MEM,.560,1.000,5,35,14,1,1,2,4
+Util,Jamal Murray~DEN,.446,.950,5,74,10,8,5,2,6
+BN,Jabari Smith Jr.~HOU,.533,.667,7,43,16,3,1,2,2
+BN,Egor Dëmin~BKN,.349,.846,7,48,9,12,4,1,8
+BN,Matas Buzelis~CHI,.488,.867,6,61,18,0,1,0,2
+BN,Day'Ron Sharpe~BKN,.586,.875,2,43,35,19,9,5,7
+IL,Dejounte Murray~NOP,-,-,-,-,-,-,-,-,-
+IL,Lauri Markkanen~UTA,-,-,-,-,-,-,-,-,-
+--,Jalen Slawson~IND,.333,.667,0,6,8,5,1,0,2
+#DH Boyax
+PG,Darryn Peterson~UTA,.452,.647,3,52,14,10,3,1,7
+SG,Derrick White~BOS,.407,.833,6,33,15,10,4,1,3
+G,Jalen Brunson~NYK,.379,.850,5,66,8,16,4,1,9
+SF,Josh Hart~NYK,.364,.600,2,21,16,19,3,1,4
+PF,Miles Bridges~PHX,.421,.667,5,43,31,10,3,1,7
+F,Cameron Johnson~DEN,.405,.750,8,41,10,9,3,0,4
+C,Jaxson Hayes~UTA,.000,.500,0,1,6,2,0,0,1
+Util,Deni Avdija~POR,.500,.731,10,97,29,21,5,0,13
+Util,Dyson Daniels~ATL,.571,.250,5,22,15,11,6,1,2
+Util,Moussa Diabaté~CHA,.615,1.000,0,24,24,5,3,2,3
+BN,Alex Caruso~OKC,.529,-,6,24,5,6,3,4,1
+BN,Bilal Coulibaly~WAS,.444,.750,6,25,7,2,0,0,1
+BN,Alperen Şengün~HOU,.581,.625,4,64,26,22,0,2,8
+BN,Pascal Siakam~IND,.391,.750,3,45,15,11,1,0,5
+IL,Ja Morant~POR,-,-,-,-,-,-,-,-,-
+IL,RJ Barrett~TOR,-,-,-,-,-,-,-,-,-
+--,Keldon Johnson~SAS,.250,.875,1,18,20,7,2,0,7
+#SUNG MIN's Fine Team
+PG,Cam Spencer~MEM,.500,.923,8,62,11,19,3,2,7
+SG,Terrence Shannon Jr.~MIN,.512,.857,3,51,13,16,2,0,7
+G,Scoot Henderson~POR,.406,.800,4,38,11,11,1,1,0
+SF,Aaron Wiggins~ATL,.526,-,6,26,1,6,3,1,3
+PF,De'Andre Hunter~SAC,.361,.571,4,34,17,12,2,0,3
+F,Jonathan Kuminga~MIN,.438,.643,4,55,21,9,4,2,9
+C,Nikola Jokić~DEN,.468,.917,4,59,28,24,5,0,10
+Util,Ty Jerome~MEM,.400,1.000,11,75,13,17,6,1,11
+Util,Victor Wembanyama~SAS,.513,.697,6,109,42,8,7,11,6
+Util,Khaman Maluach~PHX,.818,.750,0,27,19,0,1,6,6
+BN,Svi Mykhailiuk~UTA,.421,1.000,4,22,5,2,0,0,4
+BN,Isaac Okoro~CHI,.333,1.000,0,4,2,1,0,0,0
+BN,Kenrich Williams~OKC,.467,1.000,5,21,9,2,4,0,1
+BN,Kevin Porter Jr.~ORL,-,-,-,-,-,-,-,-,-
+IL,Kyle Kuzma~MIL,.436,.000,8,42,11,8,0,1,1
+IL,Cameron Boozer~MEM,-,-,-,-,-,-,-,-,-
+--,Meleek Thomas~CLE,.563,.000,3,21,6,3,1,0,0
+#Bundang H2H ❤️🍓💙
+PG,Darius Garland~LAC,.448,.833,10,67,8,29,2,0,12
+SG,Jordan Poole~NOP,.514,.950,12,67,6,5,3,0,3
+SF,Kevin Huerter~DET,.464,.667,3,31,10,13,1,3,7
+PF,Ausar Thompson~DET,.560,.333,0,29,23,18,3,7,6
+F,Franz Wagner~ORL,.475,.842,2,74,19,19,2,1,7
+C,Myles Turner~MIL,.625,.875,8,45,32,5,1,9,11
+Util,Jarrett Allen~CLE,.792,.818,0,47,20,3,5,2,6
+Util,Anthony Black~ORL,.417,.400,0,12,6,7,0,1,7
+Util,Jamal Shead~TOR,.400,-,0,4,3,6,0,0,1
+BN,Damian Lillard~POR,.314,1.000,6,47,6,12,3,0,2
+BN,Noah Clowney~BKN,.500,.500,3,14,7,5,1,1,3
+BN,Tari Eason~HOU,.632,1.000,6,32,10,8,3,2,4
+BN,Amen Thompson~HOU,.649,.563,1,58,19,14,1,3,2
+BN,Buddy Hield~CHI,.432,1.000,12,45,15,12,4,1,3
+IL,Tyrese Haliburton~IND,-,-,-,-,-,-,-,-,-
+IL,Jalen Duren~DET,-,-,-,-,-,-,-,-,-
+--,Danny Wolf~BKN,.235,1.000,3,13,4,5,0,0,5
+--,Isaac Okoro~CHI,.571,.400,4,22,7,3,1,1,2
+--,Walter Clayton Jr.~DAL,.400,-,1,5,2,2,1,0,1
+--,Brice Sensabaugh~UTA,.375,-,0,6,4,1,2,1,2
+#HelloJionHaeon
+SG,Donovan Mitchell~CLE,.468,.793,4,85,11,18,10,4,10
+G,Trey Murphy III~NOP,.478,1.000,8,64,16,5,9,0,2
+SF,Desmond Bane~ORL,.465,.857,9,55,10,12,1,0,7
+PF,Bobby Portis Jr.~MIA,.438,1.000,4,22,16,1,1,1,1
+F,Andrew Wiggins~MIA,.474,1.000,2,24,8,6,3,2,1
+C,Brook Lopez~LAC,.448,.900,5,40,19,6,1,3,3
+Util,Saddiq Bey~NOP,.300,.643,2,35,17,11,3,0,3
+Util,Devin Vassell~SAS,.348,.833,10,47,16,9,5,2,2
+Util,Robert Williams III~POR,-,-,-,-,-,-,-,-,-
+BN,LaMelo Ball~MIN,.382,1.000,7,36,9,11,2,1,4
+BN,Christian Anderson Jr.~CHA,.500,-,1,5,2,8,1,1,3
+BN,Tyler Herro~MIL,.529,1.000,9,80,11,17,4,1,11
+BN,Reed Sheppard~HOU,.444,1.000,4,21,7,12,1,1,4
+BN,Fred VanVleet~HOU,.429,-,8,32,8,13,3,3,2
+IL,Stephen Curry~GSW,-,-,-,-,-,-,-,-,-
+IL,Aday Mara~OKC,-,-,-,-,-,-,-,-,-
+--,Kris Dunn~LAC,.526,1.000,0,23,18,12,3,2,4
+#Wonhwa's Wondrous Team
+PG,Stephon Castle~SAS,.463,.941,13,91,22,38,2,2,11
+SG,Matisse Thybulle~LAL,.538,-,3,17,6,0,2,3,0
+G,Daniss Jenkins~DET,.405,1.000,5,37,10,17,4,0,12
+SF,Dillon Brooks~PHX,.412,.700,4,53,16,15,3,0,5
+PF,Jayson Tatum~BOS,.446,.750,8,84,22,20,5,2,12
+F,Paul George~BOS,.439,.750,9,48,10,14,4,0,10
+C,Ivica Zubac~IND,.433,.700,0,33,47,7,0,0,6
+Util,Derrick Jones Jr.~LAC,.444,.500,2,27,13,6,5,1,3
+Util,Isaiah Joe~DET,.583,.833,4,23,2,4,1,0,0
+Util,Dylan Harper~SAS,.577,1.000,3,35,9,9,1,0,5
+BN,Zaccharie Risacher~DAL,.625,.500,1,12,6,1,1,1,1
+BN,Julius Randle~BKN,.582,.875,7,106,24,15,1,0,16
+BN,Daniel Gafford~DAL,.692,.500,0,21,14,4,2,3,4
+BN,Joel Embiid~PHI,.357,.750,1,14,11,3,3,0,1
+IL,Kyrie Irving~DAL,.263,-,1,11,5,6,1,1,1
+IL,Paolo Banchero~ORL,-,-,-,-,-,-,-,-,-
+--,Tyrese Proctor~CLE,.167,-,0,2,3,1,0,0,0
+#Jinhwan's Perfect Team
+PG,Brandin Podziemski~GSW,.543,.400,11,53,8,12,2,2,4
+SG,Jaylen Wells~MEM,.563,.833,9,50,15,4,3,2,1
+G,Trae Young~WAS,.476,.917,5,36,3,19,3,0,4
+SF,Kyshawn George~WAS,.393,.917,4,37,14,7,2,2,2
+PF,Julian Champagnie~SAS,.487,.667,10,54,25,7,4,2,7
+F,Klay Thompson~MIA,.300,.857,6,30,5,9,4,2,3
+C,Precious Achiuwa~SAC,.611,.833,2,29,8,3,3,0,2
+Util,Christian Braun~DEN,.607,1.000,6,46,15,11,2,2,2
+Util,Jake LaRavia~LAL,.440,.800,4,30,19,3,4,0,1
+Util,Cade Cunningham~DET,-,-,-,-,-,-,-,-,-
+BN,Naji Marshall~DAL,.480,1.000,3,28,3,7,3,0,2
+BN,Tyrese Maxey~PHI,.431,.952,7,83,9,24,1,0,14
+BN,Tre Jones~CHI,.441,.875,1,45,10,25,4,1,6
+BN,Jalen Smith~CHI,.375,.833,3,20,18,7,0,1,3
+IL,LeBron James~PHI,.610,.800,11,69,23,21,1,1,6
+IL,Jimmy Butler III~GSW,-,-,-,-,-,-,-,-,-
+#Sunil's Spectacular Team
+PG,Kingston Flemings~ATL,.200,1.000,0,6,5,9,2,0,4
+SG,James Harden~CLE,.375,.931,6,69,11,19,0,1,13
+G,Luka Dončić~LAL,.427,.895,10,97,17,22,5,2,11
+SF,Toumani Camara~POR,.361,.875,6,39,22,8,3,2,3
+PF,Sandro Mamukelashvili~LAL,.167,.500,0,3,6,4,2,1,1
+F,John Collins~DET,.476,.600,3,29,15,2,4,3,8
+C,Draymond Green~GSW,.278,.500,4,15,14,15,1,1,8
+Util,Mikal Bridges~NYK,.576,-,3,41,16,9,2,3,4
+Util,Brandon Williams~GSW,.429,1.000,1,9,3,5,0,0,1
+Util,Jordan Goodwin~PHX,.556,-,3,13,4,3,2,0,1
+BN,Brandon Miller~CHA,.345,1.000,8,59,7,9,3,3,11
+BN,Ajay Mitchell~OKC,.511,.700,6,61,11,12,2,0,4
+BN,Alex Sarr~WAS,.333,1.000,2,16,6,1,0,2,2
+BN,Caleb Martin~DAL,.500,-,4,18,7,8,6,2,2
+IL,Duncan Robinson~DET,-,-,-,-,-,-,-,-,-
+IL,Chet Holmgren~OKC,-,-,-,-,-,-,-,-,-
+--,Gui Santos~GSW,.667,1.000,3,27,5,1,3,0,1
+--,Obi Toppin~IND,.667,-,3,15,2,0,0,0,0
+--,Yanic Konan Niederhäuser~LAC,.444,.000,0,8,5,1,0,2,3
+--,Malik Monk~SAC,.467,1.000,4,20,3,8,2,0,1
+--,Quenton Jackson~IND,.444,-,1,9,3,0,0,0,1
+#Yeouido Rehabs
+PG,Jrue Holiday~POR,.415,1.000,11,61,15,18,7,2,10
+SG,Ja'Kobe Walter~TOR,.333,.833,3,18,7,5,0,0,2
+G,Austin Reaves~LAL,.464,.875,8,48,16,7,1,0,10
+SF,Rui Hachimura~LAC,.500,.750,10,66,29,14,2,2,4
+PF,Joan Beringer~MIN,.500,.667,0,10,19,3,5,10,3
+F,Bam Adebayo~MIA,.489,.722,4,61,27,6,4,2,6
+C,Jusuf Nurkić~UTA,.444,-,2,10,13,13,1,0,2
+Util,Ziaire Williams~LAL,.385,.333,3,14,10,3,0,0,3
+Util,Nic Claxton~CHI,.588,.750,0,23,10,1,3,6,3
+Util,Jaylon Tyson~CLE,.400,-,0,4,4,3,3,0,0
+BN,Isaiah Hartenstein~OKC,.462,.667,0,28,37,13,3,1,4
+BN,Ryan Rollins~MIL,.378,.833,9,48,12,18,8,1,10
+BN,Kevin Durant~HOU,.532,.923,6,68,21,10,1,1,4
+BN,Naz Reid~CHA,.383,.810,6,69,18,7,3,2,7
+IL,Josh Giddey~CHI,.318,1.000,0,16,13,18,1,1,4
+IL,Zach Edey~MEM,.667,1.000,0,5,6,0,0,0,1
+#Win Now
+PG,Jeremiah Fears~NOP,.222,.727,1,29,10,20,13,1,9
+SG,Meleek Thomas~CLE,.700,1.000,3,18,1,2,1,0,1
+G,Keaton Wagler~LAC,.267,1.000,0,18,5,6,1,0,4
+SF,DeMar DeRozan~DEN,.400,1.000,0,15,7,3,3,0,3
+PF,Aaron Gordon~DEN,.381,.833,1,22,14,7,1,1,1
+F,Collin Murray-Boyles~TOR,.500,.762,1,43,22,2,8,2,8
+C,P.J. Washington~DAL,.429,.500,2,21,12,1,2,1,1
+Util,Collin Gillespie~PHX,.462,1.000,7,47,22,13,5,0,7
+Util,Michael Porter Jr.~BKN,.465,.737,9,63,26,9,4,0,12
+Util,Giannis Antetokounmpo~MIA,.567,.733,0,90,46,11,4,2,11
+BN,Brayden Burries~MIL,.444,.800,4,60,26,13,6,1,10
+BN,Shai Gilgeous-Alexander~OKC,.470,.737,9,101,8,20,0,3,7
+BN,AJ Dybantsa~WAS,.353,.889,4,36,17,10,1,1,3
+BN,Grayson Allen~CHA,-,-,-,-,-,-,-,-,-
+IL,Jaime Jaquez Jr.~MIL,.486,.500,3,40,20,9,3,1,3
+IL,Rudy Gobert~MIN,.688,.389,0,29,18,9,7,1,2
+--,Mario Hezonja~CLE,.286,-,0,4,8,0,0,0,0
+#sun's night night
+PG,De'Aaron Fox~SAS,.429,.667,0,14,5,5,0,0,6
+SG,Ayo Dosunmu~MIN,.594,.889,16,100,16,23,6,1,9
+G,Davion Mitchell~MIA,.531,.583,5,46,6,28,3,0,11
+SF,Herbert Jones~NOP,.263,.667,2,16,14,9,6,0,5
+PF,Zion Williamson~NOP,.636,.800,0,50,11,5,2,1,9
+F,Brandon Ingram~LAC,.338,.846,2,57,24,15,4,1,10
+C,Wendell Carter Jr.~ORL,.560,.500,3,37,30,8,6,1,5
+Util,Cedric Coward~MEM,.424,.882,3,68,35,11,4,3,7
+Util,Jakob Poeltl~TOR,.520,.857,0,38,26,8,6,3,5
+Util,Kel'el Ware~MIL,.641,.500,5,59,37,5,1,8,3
+BN,Norman Powell~CHI,-,-,-,-,-,-,-,-,-
+BN,Coby White~CHA,.449,.938,10,69,11,12,4,3,3
+BN,Kelly Oubre Jr.~IND,.556,.786,6,47,11,2,4,4,2
+BN,Dominick Barlow~PHI,-,-,-,-,-,-,-,-,-
+IL,Kawhi Leonard~TOR,-,-,-,-,-,-,-,-,-
+IL,CJ McCollum~ATL,-,-,-,-,-,-,-,-,-
+#Te5Te2 daddy
+PG,Javon Small~MEM,.355,1.000,5,32,7,10,4,0,4
+SG,Jalen Suggs~ORL,.357,.500,5,26,19,22,7,0,13
+G,Quentin Grimes~LAL,.333,.875,4,25,4,9,1,2,5
+SF,Tristan da Silva~ORL,.471,1.000,13,47,11,5,1,1,3
+PF,Scottie Barnes~TOR,.527,.917,6,106,16,17,2,8,5
+F,Yaxel Lendeborg~GSW,.488,.765,4,59,23,10,4,3,9
+C,Charles Bassey~GSW,.600,.750,0,39,24,3,1,3,8
+Util,Onyeka Okongwu~ATL,.313,.750,2,15,17,7,1,1,3
+Util,Walker Kessler~LAL,.632,.636,0,31,41,6,2,4,4
+Util,Oso Ighodaro~PHX,.833,-,0,10,6,5,0,0,0
+BN,OG Anunoby~NYK,-,-,-,-,-,-,-,-,-
+BN,VJ Edgecombe~PHI,.477,.857,5,53,22,26,5,1,6
+BN,Anfernee Simons~PHI,.419,.500,10,37,4,4,2,0,1
+IL,Caleb Wilson~CHI,-,-,-,-,-,-,-,-,-
+IL,Anthony Edwards~MIN,-,-,-,-,-,-,-,-,-
+--,Kasparas Jakučionis~MIL,.286,-,0,4,4,6,0,0,2
+--,Taylor Hendricks~MEM,.200,-,1,3,4,1,0,0,1
+--,Nate Ament~MIL,.400,.750,0,7,4,1,0,1,1
+#Midnight
+PG,Mikel Brown Jr.~BKN,.452,.600,9,53,9,16,3,0,8
+SG,Miles McBride~NYK,.400,.667,3,13,3,1,0,0,1
+G,Collin Sexton~LAL,.407,.714,3,30,8,5,2,3,4
+SF,Keegan Murray~SAC,.412,.500,4,34,8,3,1,1,5
+PF,Ace Bailey~UTA,.474,.667,6,44,14,5,3,2,5
+F,Evan Mobley~CLE,-,-,-,-,-,-,-,-,-
+C,Karl-Anthony Towns~NYK,.477,.667,4,58,31,15,2,5,7
+Util,Aaron Nesmith~IND,.292,1.000,3,25,10,4,3,1,4
+Util,Pelle Larsson~MIA,.480,.750,4,31,9,9,1,1,4
+Util,Yves Missi~NOP,.211,-,0,8,25,4,0,3,1
+BN,Cooper Flagg~DAL,.477,.824,2,58,13,20,5,4,3
+BN,Jaylen Brown~PHI,.455,.833,1,26,3,5,2,0,0
+BN,Andrew Nembhard~IND,.350,.667,4,38,7,18,5,0,7
+IL,Jaren Jackson Jr.~UTA,-,-,-,-,-,-,-,-,-
+IL,Kon Knueppel~CHA,-,-,-,-,-,-,-,-,-

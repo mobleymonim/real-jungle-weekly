@@ -1,0 +1,1615 @@
+{
+ "league": "Real Jungle",
+ "leagueId": 42428,
+ "week": 6,
+ "dates": "Nov 23 - 29, 2026",
+ "cats": [
+  "FG%",
+  "FT%",
+  "3PTM",
+  "PTS",
+  "REB",
+  "AST",
+  "ST",
+  "BLK",
+  "TO"
+ ],
+ "teams": {
+  "Ogeum tripleS 🎼⭐": {
+   "mgr": "Soohyup",
+   "fgma": "233/465",
+   "ftma": "114/140",
+   "gp": 44,
+   "s": [
+    0.501,
+    0.814,
+    75,
+    655,
+    237,
+    99,
+    47,
+    32,
+    76
+   ]
+  },
+  "Wonhwa's Wondrous Team": {
+   "mgr": "Wonhwa",
+   "fgma": "232/496",
+   "ftma": "89/113",
+   "gp": 40,
+   "s": [
+    0.468,
+    0.788,
+    61,
+    614,
+    220,
+    160,
+    35,
+    13,
+    87
+   ]
+  },
+  "Bundang H2H ❤️🍓💙": {
+   "mgr": "병현",
+   "fgma": "225/452",
+   "ftma": "97/122",
+   "gp": 48,
+   "s": [
+    0.498,
+    0.795,
+    71,
+    618,
+    201,
+    167,
+    33,
+    32,
+    84
+   ]
+  },
+  "Gangseo Supersonics": {
+   "mgr": "Woongjin",
+   "fgma": "238/539",
+   "ftma": "101/131",
+   "gp": 41,
+   "s": [
+    0.442,
+    0.771,
+    75,
+    652,
+    255,
+    170,
+    25,
+    26,
+    81
+   ]
+  },
+  "DH Boyax": {
+   "mgr": "Donghyeon",
+   "fgma": "206/467",
+   "ftma": "100/137",
+   "gp": 43,
+   "s": [
+    0.441,
+    0.73,
+    64,
+    576,
+    241,
+    161,
+    40,
+    14,
+    75
+   ]
+  },
+  "Sunil's Spectacular Team": {
+   "mgr": "Sunil",
+   "fgma": "199/464",
+   "ftma": "89/104",
+   "gp": 44,
+   "s": [
+    0.429,
+    0.856,
+    67,
+    554,
+    162,
+    136,
+    37,
+    22,
+    79
+   ]
+  },
+  "HelloJionHaeon": {
+   "mgr": "donghwan",
+   "fgma": "200/455",
+   "ftma": "96/110",
+   "gp": 42,
+   "s": [
+    0.44,
+    0.873,
+    73,
+    569,
+    168,
+    141,
+    47,
+    21,
+    57
+   ]
+  },
+  "Midnight": {
+   "mgr": "Mark",
+   "fgma": "155/369",
+   "ftma": "65/89",
+   "gp": 39,
+   "s": [
+    0.42,
+    0.73,
+    43,
+    418,
+    140,
+    105,
+    27,
+    20,
+    49
+   ]
+  },
+  "Jinhwan's Perfect Team": {
+   "mgr": "Jinhwan",
+   "fgma": "211/437",
+   "ftma": "106/127",
+   "gp": 44,
+   "s": [
+    0.483,
+    0.835,
+    82,
+    610,
+    175,
+    159,
+    36,
+    15,
+    57
+   ]
+  },
+  "Yeouido Rehabs": {
+   "mgr": "Junnyung",
+   "fgma": "196/442",
+   "ftma": "95/119",
+   "gp": 44,
+   "s": [
+    0.443,
+    0.798,
+    62,
+    549,
+    257,
+    139,
+    42,
+    28,
+    73
+   ]
+  },
+  "sun's night night": {
+   "mgr": "sun",
+   "fgma": "223/451",
+   "ftma": "103/134",
+   "gp": 43,
+   "s": [
+    0.494,
+    0.769,
+    52,
+    601,
+    226,
+    131,
+    46,
+    25,
+    75
+   ]
+  },
+  "Win Now": {
+   "mgr": "세호",
+   "fgma": "230/515",
+   "ftma": "132/179",
+   "gp": 45,
+   "s": [
+    0.447,
+    0.737,
+    44,
+    636,
+    262,
+    135,
+    59,
+    14,
+    82
+   ]
+  },
+  "SUNG MIN's Fine Team": {
+   "mgr": "SUNG MIN",
+   "fgma": "240/516",
+   "ftma": "96/128",
+   "gp": 43,
+   "s": [
+    0.465,
+    0.75,
+    70,
+    646,
+    209,
+    138,
+    39,
+    25,
+    68
+   ]
+  },
+  "Te5Te2 daddy": {
+   "mgr": "Teodad",
+   "fgma": "183/394",
+   "ftma": "73/90",
+   "gp": 43,
+   "s": [
+    0.464,
+    0.811,
+    55,
+    494,
+    206,
+    132,
+    30,
+    24,
+    65
+   ]
+  }
+ },
+ "matchups": [
+  [
+   "Ogeum tripleS 🎼⭐",
+   "Wonhwa's Wondrous Team"
+  ],
+  [
+   "Bundang H2H ❤️🍓💙",
+   "Gangseo Supersonics"
+  ],
+  [
+   "DH Boyax",
+   "Sunil's Spectacular Team"
+  ],
+  [
+   "HelloJionHaeon",
+   "Midnight"
+  ],
+  [
+   "Jinhwan's Perfect Team",
+   "Yeouido Rehabs"
+  ],
+  [
+   "sun's night night",
+   "Win Now"
+  ],
+  [
+   "SUNG MIN's Fine Team",
+   "Te5Te2 daddy"
+  ]
+ ],
+ "standings": [
+  [
+   "Gangseo Supersonics",
+   "39-14-1"
+  ],
+  [
+   "Ogeum tripleS 🎼⭐",
+   "34-20-0"
+  ],
+  [
+   "DH Boyax",
+   "33-20-1"
+  ],
+  [
+   "SUNG MIN's Fine Team",
+   "33-20-1"
+  ],
+  [
+   "Bundang H2H ❤️🍓💙",
+   "32-20-2"
+  ],
+  [
+   "HelloJionHaeon",
+   "29-24-1"
+  ],
+  [
+   "Wonhwa's Wondrous Team",
+   "28-24-2"
+  ],
+  [
+   "Jinhwan's Perfect Team",
+   "26-28-0"
+  ],
+  [
+   "Sunil's Spectacular Team",
+   "24-28-2"
+  ],
+  [
+   "Yeouido Rehabs",
+   "23-31-0"
+  ],
+  [
+   "Win Now",
+   "21-32-1"
+  ],
+  [
+   "sun's night night",
+   "18-36-0"
+  ],
+  [
+   "Te5Te2 daddy",
+   "18-36-0"
+  ],
+  [
+   "Midnight",
+   "14-39-1"
+  ]
+ ],
+ "teamIds": {
+  "Ogeum tripleS 🎼⭐": 1,
+  "Bundang H2H ❤️🍓💙": 2,
+  "DH Boyax": 3,
+  "Gangseo Supersonics": 4,
+  "HelloJionHaeon": 5,
+  "Jinhwan's Perfect Team": 6,
+  "Midnight": 7,
+  "sun's night night": 8,
+  "SUNG MIN's Fine Team": 9,
+  "Sunil's Spectacular Team": 10,
+  "Te5Te2 daddy": 11,
+  "Win Now": 12,
+  "Yeouido Rehabs": 13,
+  "Wonhwa's Wondrous Team": 14
+ },
+ "photos": {
+  "Egor Dëmin": 10445,
+  "Nickeil Alexander-Walker": 6205,
+  "Keyonte George": 10100,
+  "Matas Buzelis": 10265,
+  "Jabari Smith Jr.": 6693,
+  "Jaden McDaniels": 6420,
+  "Day'Ron Sharpe": 6571,
+  "Neemias Queta": 6581,
+  "Peyton Watson": 6720,
+  "Isaiah Stewart": 6408,
+  "Jamal Murray": 5638,
+  "Paul Reed": 6450,
+  "Landry Shamet": 6037,
+  "Kingston Flemings": 10574,
+  "Dejounte Murray": 5660,
+  "Lauri Markkanen": 5769,
+  "Jordan Poole": 6216,
+  "Amen Thompson": 10108,
+  "Darius Garland": 6167,
+  "Buddy Hield": 5637,
+  "Tari Eason": 6707,
+  "Brice Sensabaugh": 10122,
+  "Myles Turner": 5471,
+  "Isaac Okoro": 6397,
+  "Damian Lillard": 5012,
+  "Jarrett Allen": 5835,
+  "Anthony Black": 10095,
+  "Kevin Huerter": 6030,
+  "Ausar Thompson": 10096,
+  "Franz Wagner": 6550,
+  "Tyrese Haliburton": 6404,
+  "Jalen Duren": 6703,
+  "Darryn Peterson": 10590,
+  "Deni Avdija": 6401,
+  "Alex Caruso": 5754,
+  "Keldon Johnson": 6217,
+  "Miles Bridges": 6023,
+  "Alperen Şengün": 6558,
+  "Pascal Siakam": 5658,
+  "Jalen Brunson": 6044,
+  "Moussa Diabaté": 6733,
+  "Derrick White": 5842,
+  "Josh Hart": 5843,
+  "Dyson Daniels": 6698,
+  "Cameron Johnson": 6173,
+  "Bilal Coulibaly": 10099,
+  "Ja Morant": 6164,
+  "RJ Barrett": 6165,
+  "Immanuel Quickley": 6417,
+  "Zach LaVine": 5324,
+  "Darius Acuff Jr.": 10582,
+  "Jalen Green": 6513,
+  "Derik Queen": 10444,
+  "Domantas Sabonis": 5642,
+  "Donovan Clingan": 10285,
+  "Devin Booker": 5473,
+  "Jared McCain": 10276,
+  "Mo Bamba": 6017,
+  "Payton Pritchard": 6418,
+  "De'Anthony Melton": 6057,
+  "Jalen Johnson": 6562,
+  "Anthony Davis": 5007,
+  "LaMelo Ball": 6395,
+  "Tyler Herro": 6175,
+  "Donovan Mitchell": 5826,
+  "Devin Vassell": 6403,
+  "Saddiq Bey": 6411,
+  "Trey Murphy III": 6559,
+  "Brook Lopez": 4472,
+  "Reed Sheppard": 10288,
+  "Fred VanVleet": 5727,
+  "Kris Dunn": 5636,
+  "Bobby Portis Jr.": 5482,
+  "Desmond Bane": 6422,
+  "Andrew Wiggins": 5292,
+  "Aday Mara": 10579,
+  "Stephen Curry": 4612,
+  "Tyrese Maxey": 6413,
+  "Jaylen Wells": 10340,
+  "Trae Young": 6016,
+  "Julian Champagnie": 6754,
+  "LeBron James": 3704,
+  "Jake LaRavia": 6709,
+  "Jalen Smith": 6402,
+  "Tre Jones": 6433,
+  "Kyshawn George": 10272,
+  "Naji Marshall": 6499,
+  "Brandin Podziemski": 10115,
+  "Klay Thompson": 4892,
+  "Christian Braun": 6711,
+  "Cade Cunningham": 6512,
+  "Tobias Harris": 4901,
+  "Mikel Brown Jr.": 10588,
+  "Jaylen Brown": 5602,
+  "Collin Sexton": 6019,
+  "Ace Bailey": 10462,
+  "Keegan Murray": 6694,
+  "Evan Mobley": 6514,
+  "Yves Missi": 10289,
+  "Andrew Nembhard": 6721,
+  "Aaron Nesmith": 6406,
+  "Pelle Larsson": 10312,
+  "Karl-Anthony Towns": 5432,
+  "Miles McBride": 6578,
+  "Cooper Flagg": 10468,
+  "Jaren Jackson Jr.": 6015,
+  "Kon Knueppel": 10450,
+  "De'Aaron Fox": 5767,
+  "Herbert Jones": 6577,
+  "Ayo Dosunmu": 6580,
+  "Kelly Oubre Jr.": 5475,
+  "Zion Williamson": 6163,
+  "Brandon Ingram": 5601,
+  "Jakob Poeltl": 5640,
+  "Kel'el Ware": 10274,
+  "Cedric Coward": 10465,
+  "Coby White": 6169,
+  "Norman Powell": 5506,
+  "Davion Mitchell": 6551,
+  "Wendell Carter Jr.": 6018,
+  "CJ McCollum": 5161,
+  "Kawhi Leonard": 4896,
+  "Cam Spencer": 10327,
+  "Terrence Shannon Jr.": 10280,
+  "Meleek Thomas": 10617,
+  "De'Andre Hunter": 6166,
+  "Kyle Kuzma": 5840,
+  "Jonathan Kuminga": 6549,
+  "Nikola Jokić": 5352,
+  "Khaman Maluach": 10447,
+  "Ty Jerome": 6212,
+  "Svi Mykhailiuk": 6058,
+  "Max Strus": 6267,
+  "Jerami Grant": 5350,
+  "Aaron Wiggins": 6597,
+  "Victor Wembanyama": 10094,
+  "Cameron Boozer": 10592,
+  "Quenton Jackson": 6776,
+  "Ajay Mitchell": 10304,
+  "Luka Dončić": 6014,
+  "Toumani Camara": 10065,
+  "Brandon Miller": 10104,
+  "Gui Santos": 6745,
+  "Sandro Mamukelashvili": 6596,
+  "James Harden": 4563,
+  "Yanic Konan Niederhäuser": 10441,
+  "Malik Monk": 5824,
+  "Mikal Bridges": 6021,
+  "Draymond Green": 5069,
+  "John Collins": 5832,
+  "Alex Sarr": 10294,
+  "Duncan Robinson": 6073,
+  "Chet Holmgren": 6692,
+  "Kasparas Jakučionis": 10452,
+  "Quentin Grimes": 6567,
+  "VJ Edgecombe": 10454,
+  "Scottie Barnes": 6515,
+  "Taylor Hendricks": 10110,
+  "Nate Ament": 10581,
+  "Onyeka Okongwu": 6398,
+  "Walker Kessler": 6712,
+  "Anfernee Simons": 6035,
+  "Javon Small": 10494,
+  "Charles Bassey": 6595,
+  "Jalen Suggs": 6516,
+  "OG Anunoby": 5836,
+  "Yaxel Lendeborg": 10571,
+  "Caleb Wilson": 10595,
+  "Anthony Edwards": 6355,
+  "Shai Gilgeous-Alexander": 6022,
+  "Brayden Burries": 10576,
+  "Keaton Wagler": 10585,
+  "Michael Porter Jr.": 6025,
+  "Mario Hezonja": 5465,
+  "Jaime Jaquez Jr.": 10092,
+  "Rudy Gobert": 5197,
+  "Jeremiah Fears": 10440,
+  "Collin Gillespie": 6751,
+  "Collin Murray-Boyles": 10443,
+  "Jamal Shead": 10333,
+  "AJ Dybantsa": 10599,
+  "Aaron Gordon": 5295,
+  "Giannis Antetokounmpo": 5185,
+  "P.J. Washington": 6174,
+  "Grayson Allen": 6032,
+  "Jrue Holiday": 4622,
+  "Josh Giddey": 6548,
+  "Ryan Rollins": 6734,
+  "Rui Hachimura": 6171,
+  "Joan Beringer": 10460,
+  "Ziaire Williams": 6552,
+  "Nic Claxton": 6219,
+  "Kevin Durant": 4244,
+  "Isaiah Hartenstein": 5856,
+  "Naz Reid": 6253,
+  "Austin Reaves": 6606,
+  "Bam Adebayo": 5827,
+  "Ja'Kobe Walter": 10278,
+  "Zach Edey": 10287,
+  "Jusuf Nurkić": 5327,
+  "Jaylon Tyson": 10279,
+  "Stephon Castle": 10290,
+  "Matisse Thybulle": 6208,
+  "Dillon Brooks": 5858,
+  "Derrick Jones Jr.": 5747,
+  "Julius Randle": 5318,
+  "Ivica Zubac": 5663,
+  "Daniel Gafford": 6226,
+  "Zaccharie Risacher": 10296,
+  "Joel Embiid": 5294,
+  "Daniss Jenkins": 10316,
+  "Kyrie Irving": 4840,
+  "Paul George": 4725,
+  "Jayson Tatum": 5765,
+  "Jimmy Butler III": 4912,
+  "Dylan Harper": 10467,
+  "Paolo Banchero": 6691,
+  "Walter Clayton Jr.": 10461,
+  "Scoot Henderson": 10048,
+  "Kenrich Williams": 6076,
+  "Caleb Martin": 6275,
+  "Tristan da Silva": 10275,
+  "Nikola Jović": 6717,
+  "DeMar DeRozan": 4614,
+  "Tyrese Proctor": 10472,
+  "Jalen Slawson": 10089,
+  "Danny Wolf": 10456,
+  "Precious Achiuwa": 6412,
+  "Bones Hyland": 6568,
+  "Luke Kornet": 5903,
+  "Kevin Porter Jr.": 6218,
+  "Isaiah Joe": 6441,
+  "Noah Clowney": 10121,
+  "Christian Anderson Jr.": 10575,
+  "Jaxson Hayes": 6170,
+  "Obi Toppin": 6400,
+  "Allen Graves": 10570,
+  "Robert Williams III": 6038,
+  "Dominick Barlow": 6791,
+  "Brandon Williams": 6679,
+  "Jordan Goodwin": 6616,
+  "Oso Ighodaro": 10313
+ },
+ "playerGp": {
+  "Darius Acuff Jr.|Gangseo Supersonics": 3,
+  "Devin Booker|Gangseo Supersonics": 4,
+  "Payton Pritchard|Gangseo Supersonics": 3,
+  "Jalen Green|Gangseo Supersonics": 4,
+  "Domantas Sabonis|Gangseo Supersonics": 3,
+  "Jalen Johnson|Gangseo Supersonics": 2,
+  "Donovan Clingan|Gangseo Supersonics": 4,
+  "De'Anthony Melton|Gangseo Supersonics": 3,
+  "Bones Hyland|Gangseo Supersonics": 2,
+  "Immanuel Quickley|Gangseo Supersonics": 3,
+  "Derik Queen|Gangseo Supersonics": 2,
+  "Jared McCain|Gangseo Supersonics": 3,
+  "Anthony Davis|Gangseo Supersonics": 1,
+  "Zach LaVine|Gangseo Supersonics": 1,
+  "Mo Bamba|Gangseo Supersonics": 1,
+  "Nickeil Alexander-Walker|Ogeum tripleS 🎼⭐": 2,
+  "Landry Shamet|Ogeum tripleS 🎼⭐": 3,
+  "Keyonte George|Ogeum tripleS 🎼⭐": 3,
+  "Jaden McDaniels|Ogeum tripleS 🎼⭐": 4,
+  "Peyton Watson|Ogeum tripleS 🎼⭐": 3,
+  "Allen Graves|Ogeum tripleS 🎼⭐": 1,
+  "Paul Reed|Ogeum tripleS 🎼⭐": 3,
+  "Neemias Queta|Ogeum tripleS 🎼⭐": 3,
+  "Isaiah Stewart|Ogeum tripleS 🎼⭐": 3,
+  "Jamal Murray|Ogeum tripleS 🎼⭐": 3,
+  "Jabari Smith Jr.|Ogeum tripleS 🎼⭐": 3,
+  "Egor Dëmin|Ogeum tripleS 🎼⭐": 4,
+  "Matas Buzelis|Ogeum tripleS 🎼⭐": 3,
+  "Day'Ron Sharpe|Ogeum tripleS 🎼⭐": 4,
+  "Jalen Slawson|Ogeum tripleS 🎼⭐": 2,
+  "Darryn Peterson|DH Boyax": 3,
+  "Derrick White|DH Boyax": 3,
+  "Jalen Brunson|DH Boyax": 3,
+  "Josh Hart|DH Boyax": 2,
+  "Miles Bridges|DH Boyax": 4,
+  "Cameron Johnson|DH Boyax": 3,
+  "Jaxson Hayes|DH Boyax": 1,
+  "Deni Avdija|DH Boyax": 4,
+  "Dyson Daniels|DH Boyax": 2,
+  "Moussa Diabaté|DH Boyax": 2,
+  "Alex Caruso|DH Boyax": 2,
+  "Bilal Coulibaly|DH Boyax": 2,
+  "Alperen Şengün|DH Boyax": 3,
+  "Pascal Siakam|DH Boyax": 3,
+  "Keldon Johnson|DH Boyax": 3,
+  "Cam Spencer|SUNG MIN's Fine Team": 4,
+  "Terrence Shannon Jr.|SUNG MIN's Fine Team": 4,
+  "Scoot Henderson|SUNG MIN's Fine Team": 2,
+  "Aaron Wiggins|SUNG MIN's Fine Team": 2,
+  "De'Andre Hunter|SUNG MIN's Fine Team": 3,
+  "Jonathan Kuminga|SUNG MIN's Fine Team": 4,
+  "Nikola Jokić|SUNG MIN's Fine Team": 3,
+  "Ty Jerome|SUNG MIN's Fine Team": 4,
+  "Victor Wembanyama|SUNG MIN's Fine Team": 3,
+  "Khaman Maluach|SUNG MIN's Fine Team": 3,
+  "Svi Mykhailiuk|SUNG MIN's Fine Team": 2,
+  "Isaac Okoro|SUNG MIN's Fine Team": 1,
+  "Kenrich Williams|SUNG MIN's Fine Team": 2,
+  "Kyle Kuzma|SUNG MIN's Fine Team": 3,
+  "Meleek Thomas|SUNG MIN's Fine Team": 2,
+  "Darius Garland|Bundang H2H ❤️🍓💙": 4,
+  "Jordan Poole|Bundang H2H ❤️🍓💙": 3,
+  "Kevin Huerter|Bundang H2H ❤️🍓💙": 3,
+  "Ausar Thompson|Bundang H2H ❤️🍓💙": 3,
+  "Franz Wagner|Bundang H2H ❤️🍓💙": 3,
+  "Myles Turner|Bundang H2H ❤️🍓💙": 4,
+  "Jarrett Allen|Bundang H2H ❤️🍓💙": 3,
+  "Anthony Black|Bundang H2H ❤️🍓💙": 2,
+  "Jamal Shead|Bundang H2H ❤️🍓💙": 1,
+  "Damian Lillard|Bundang H2H ❤️🍓💙": 2,
+  "Noah Clowney|Bundang H2H ❤️🍓💙": 2,
+  "Tari Eason|Bundang H2H ❤️🍓💙": 3,
+  "Amen Thompson|Bundang H2H ❤️🍓💙": 3,
+  "Buddy Hield|Bundang H2H ❤️🍓💙": 3,
+  "Danny Wolf|Bundang H2H ❤️🍓💙": 3,
+  "Isaac Okoro|Bundang H2H ❤️🍓💙": 2,
+  "Walter Clayton Jr.|Bundang H2H ❤️🍓💙": 1,
+  "Brice Sensabaugh|Bundang H2H ❤️🍓💙": 1,
+  "Donovan Mitchell|HelloJionHaeon": 3,
+  "Trey Murphy III|HelloJionHaeon": 3,
+  "Desmond Bane|HelloJionHaeon": 3,
+  "Bobby Portis Jr.|HelloJionHaeon": 3,
+  "Andrew Wiggins|HelloJionHaeon": 3,
+  "Brook Lopez|HelloJionHaeon": 4,
+  "Saddiq Bey|HelloJionHaeon": 3,
+  "Devin Vassell|HelloJionHaeon": 4,
+  "LaMelo Ball|HelloJionHaeon": 2,
+  "Christian Anderson Jr.|HelloJionHaeon": 1,
+  "Tyler Herro|HelloJionHaeon": 3,
+  "Reed Sheppard|HelloJionHaeon": 3,
+  "Fred VanVleet|HelloJionHaeon": 3,
+  "Kris Dunn|HelloJionHaeon": 3,
+  "Stephon Castle|Wonhwa's Wondrous Team": 4,
+  "Matisse Thybulle|Wonhwa's Wondrous Team": 2,
+  "Daniss Jenkins|Wonhwa's Wondrous Team": 3,
+  "Dillon Brooks|Wonhwa's Wondrous Team": 4,
+  "Jayson Tatum|Wonhwa's Wondrous Team": 3,
+  "Paul George|Wonhwa's Wondrous Team": 3,
+  "Ivica Zubac|Wonhwa's Wondrous Team": 3,
+  "Derrick Jones Jr.|Wonhwa's Wondrous Team": 3,
+  "Isaiah Joe|Wonhwa's Wondrous Team": 1,
+  "Dylan Harper|Wonhwa's Wondrous Team": 2,
+  "Zaccharie Risacher|Wonhwa's Wondrous Team": 1,
+  "Julius Randle|Wonhwa's Wondrous Team": 4,
+  "Daniel Gafford|Wonhwa's Wondrous Team": 2,
+  "Joel Embiid|Wonhwa's Wondrous Team": 1,
+  "Kyrie Irving|Wonhwa's Wondrous Team": 1,
+  "Tyrese Proctor|Wonhwa's Wondrous Team": 1,
+  "Brandin Podziemski|Jinhwan's Perfect Team": 3,
+  "Jaylen Wells|Jinhwan's Perfect Team": 4,
+  "Trae Young|Jinhwan's Perfect Team": 2,
+  "Kyshawn George|Jinhwan's Perfect Team": 2,
+  "Julian Champagnie|Jinhwan's Perfect Team": 4,
+  "Klay Thompson|Jinhwan's Perfect Team": 3,
+  "Precious Achiuwa|Jinhwan's Perfect Team": 2,
+  "Christian Braun|Jinhwan's Perfect Team": 3,
+  "Jake LaRavia|Jinhwan's Perfect Team": 3,
+  "Naji Marshall|Jinhwan's Perfect Team": 2,
+  "Tyrese Maxey|Jinhwan's Perfect Team": 4,
+  "Tre Jones|Jinhwan's Perfect Team": 3,
+  "Jalen Smith|Jinhwan's Perfect Team": 2,
+  "LeBron James|Jinhwan's Perfect Team": 3,
+  "Kingston Flemings|Sunil's Spectacular Team": 2,
+  "James Harden|Sunil's Spectacular Team": 3,
+  "Luka Dončić|Sunil's Spectacular Team": 3,
+  "Toumani Camara|Sunil's Spectacular Team": 4,
+  "Sandro Mamukelashvili|Sunil's Spectacular Team": 2,
+  "John Collins|Sunil's Spectacular Team": 3,
+  "Draymond Green|Sunil's Spectacular Team": 3,
+  "Mikal Bridges|Sunil's Spectacular Team": 3,
+  "Brandon Williams|Sunil's Spectacular Team": 1,
+  "Jordan Goodwin|Sunil's Spectacular Team": 1,
+  "Brandon Miller|Sunil's Spectacular Team": 3,
+  "Ajay Mitchell|Sunil's Spectacular Team": 3,
+  "Alex Sarr|Sunil's Spectacular Team": 2,
+  "Caleb Martin|Sunil's Spectacular Team": 2,
+  "Gui Santos|Sunil's Spectacular Team": 2,
+  "Obi Toppin|Sunil's Spectacular Team": 1,
+  "Yanic Konan Niederhäuser|Sunil's Spectacular Team": 3,
+  "Malik Monk|Sunil's Spectacular Team": 2,
+  "Quenton Jackson|Sunil's Spectacular Team": 1,
+  "Jrue Holiday|Yeouido Rehabs": 4,
+  "Ja'Kobe Walter|Yeouido Rehabs": 2,
+  "Austin Reaves|Yeouido Rehabs": 2,
+  "Rui Hachimura|Yeouido Rehabs": 4,
+  "Joan Beringer|Yeouido Rehabs": 4,
+  "Bam Adebayo|Yeouido Rehabs": 3,
+  "Jusuf Nurkić|Yeouido Rehabs": 1,
+  "Ziaire Williams|Yeouido Rehabs": 3,
+  "Nic Claxton|Yeouido Rehabs": 3,
+  "Jaylon Tyson|Yeouido Rehabs": 1,
+  "Isaiah Hartenstein|Yeouido Rehabs": 3,
+  "Ryan Rollins|Yeouido Rehabs": 4,
+  "Kevin Durant|Yeouido Rehabs": 3,
+  "Naz Reid|Yeouido Rehabs": 3,
+  "Josh Giddey|Yeouido Rehabs": 2,
+  "Zach Edey|Yeouido Rehabs": 1,
+  "Jeremiah Fears|Win Now": 3,
+  "Meleek Thomas|Win Now": 1,
+  "Keaton Wagler|Win Now": 3,
+  "DeMar DeRozan|Win Now": 2,
+  "Aaron Gordon|Win Now": 3,
+  "Collin Murray-Boyles|Win Now": 3,
+  "P.J. Washington|Win Now": 2,
+  "Collin Gillespie|Win Now": 4,
+  "Michael Porter Jr.|Win Now": 4,
+  "Giannis Antetokounmpo|Win Now": 3,
+  "Brayden Burries|Win Now": 4,
+  "Shai Gilgeous-Alexander|Win Now": 3,
+  "AJ Dybantsa|Win Now": 2,
+  "Jaime Jaquez Jr.|Win Now": 3,
+  "Rudy Gobert|Win Now": 3,
+  "Mario Hezonja|Win Now": 2,
+  "De'Aaron Fox|sun's night night": 2,
+  "Ayo Dosunmu|sun's night night": 4,
+  "Davion Mitchell|sun's night night": 3,
+  "Herbert Jones|sun's night night": 3,
+  "Zion Williamson|sun's night night": 2,
+  "Brandon Ingram|sun's night night": 4,
+  "Wendell Carter Jr.|sun's night night": 3,
+  "Cedric Coward|sun's night night": 4,
+  "Jakob Poeltl|sun's night night": 3,
+  "Kel'el Ware|sun's night night": 4,
+  "Coby White|sun's night night": 3,
+  "Kelly Oubre Jr.|sun's night night": 3,
+  "Javon Small|Te5Te2 daddy": 4,
+  "Jalen Suggs|Te5Te2 daddy": 3,
+  "Quentin Grimes|Te5Te2 daddy": 3,
+  "Tristan da Silva|Te5Te2 daddy": 3,
+  "Scottie Barnes|Te5Te2 daddy": 3,
+  "Yaxel Lendeborg|Te5Te2 daddy": 3,
+  "Charles Bassey|Te5Te2 daddy": 3,
+  "Onyeka Okongwu|Te5Te2 daddy": 2,
+  "Walker Kessler|Te5Te2 daddy": 3,
+  "Oso Ighodaro|Te5Te2 daddy": 1,
+  "VJ Edgecombe|Te5Te2 daddy": 4,
+  "Anfernee Simons|Te5Te2 daddy": 4,
+  "Kasparas Jakučionis|Te5Te2 daddy": 2,
+  "Taylor Hendricks|Te5Te2 daddy": 1,
+  "Nate Ament|Te5Te2 daddy": 1,
+  "Mikel Brown Jr.|Midnight": 4,
+  "Miles McBride|Midnight": 1,
+  "Collin Sexton|Midnight": 3,
+  "Keegan Murray|Midnight": 3,
+  "Ace Bailey|Midnight": 3,
+  "Karl-Anthony Towns|Midnight": 3,
+  "Aaron Nesmith|Midnight": 2,
+  "Pelle Larsson|Midnight": 3,
+  "Yves Missi|Midnight": 3,
+  "Cooper Flagg|Midnight": 2,
+  "Jaylen Brown|Midnight": 2,
+  "Andrew Nembhard|Midnight": 3
+ },
+ "asOf": "2026-11-30 13:59",
+ "collected": "2026-11-30",
+ "commissioner": "Soohyup",
+ "source": "yahoo-api",
+ "nextWeek": {
+  "week": 7,
+  "dates": "Nov 30 - Dec 13, 2026",
+  "start": "2026-11-30",
+  "end": "2026-12-13",
+  "activeSlots": 10,
+  "basis": "Yahoo average_season + average_lastmonth (50/50), ESPN schedule",
+  "teams": {
+   "Ogeum tripleS 🎼⭐": {
+    "gp": 66,
+    "out": [
+     "Dejounte Murray",
+     "Lauri Markkanen"
+    ],
+    "s": [
+     0.4814867660697723,
+     0.8132162887100708,
+     114,
+     955,
+     325,
+     191,
+     55,
+     51,
+     116
+    ]
+   },
+   "HelloJionHaeon": {
+    "gp": 57,
+    "out": [
+     "Robert Williams III",
+     "LaMelo Ball",
+     "Stephen Curry",
+     "Aday Mara"
+    ],
+    "s": [
+     0.44735809060218273,
+     0.8342189160467587,
+     123,
+     811,
+     214,
+     174,
+     55,
+     24,
+     76
+    ]
+   },
+   "Bundang H2H ❤️🍓💙": {
+    "gp": 56,
+    "out": [
+     "Myles Turner",
+     "Jalen Duren",
+     "Damian Lillard",
+     "Tyrese Haliburton"
+    ],
+    "s": [
+     0.48451890185071494,
+     0.7952103162419405,
+     76,
+     757,
+     264,
+     224,
+     51,
+     34,
+     110
+    ]
+   },
+   "SUNG MIN's Fine Team": {
+    "gp": 59,
+    "out": [
+     "Svi Mykhailiuk",
+     "Kevin Porter Jr.",
+     "Cameron Boozer"
+    ],
+    "s": [
+     0.48441391803154965,
+     0.7826086956521742,
+     98,
+     882,
+     301,
+     193,
+     49,
+     35,
+     99
+    ]
+   },
+   "DH Boyax": {
+    "gp": 62,
+    "out": [
+     "Josh Hart",
+     "Ja Morant",
+     "RJ Barrett"
+    ],
+    "s": [
+     0.4778283115406479,
+     0.7659967659967661,
+     86,
+     924,
+     364,
+     235,
+     71,
+     37,
+     107
+    ]
+   },
+   "Gangseo Supersonics": {
+    "gp": 65,
+    "out": [
+     "Zach LaVine"
+    ],
+    "s": [
+     0.460501662133575,
+     0.8052689352360042,
+     108,
+     1052,
+     372,
+     250,
+     58,
+     33,
+     138
+    ]
+   },
+   "Jinhwan's Perfect Team": {
+    "gp": 58,
+    "out": [
+     "Cade Cunningham",
+     "LeBron James",
+     "Jimmy Butler III"
+    ],
+    "s": [
+     0.46938431735871283,
+     0.8056436271401397,
+     115,
+     799,
+     229,
+     201,
+     58,
+     34,
+     85
+    ]
+   },
+   "Midnight": {
+    "gp": 56,
+    "out": [
+     "Evan Mobley",
+     "Jaren Jackson Jr.",
+     "Kon Knueppel"
+    ],
+    "s": [
+     0.449131723845828,
+     0.7726601712429878,
+     83,
+     744,
+     275,
+     178,
+     52,
+     29,
+     101
+    ]
+   },
+   "sun's night night": {
+    "gp": 55,
+    "out": [
+     "Zion Williamson",
+     "Norman Powell",
+     "Kawhi Leonard",
+     "CJ McCollum"
+    ],
+    "s": [
+     0.46995856353591176,
+     0.8035654221325264,
+     70,
+     733,
+     283,
+     172,
+     57,
+     36,
+     96
+    ]
+   },
+   "Te5Te2 daddy": {
+    "gp": 54,
+    "out": [
+     "Caleb Wilson",
+     "Anthony Edwards"
+    ],
+    "s": [
+     0.48014822657490736,
+     0.738345864661654,
+     80,
+     746,
+     303,
+     162,
+     49,
+     39,
+     96
+    ]
+   },
+   "Sunil's Spectacular Team": {
+    "gp": 61,
+    "out": [
+     "Duncan Robinson",
+     "Chet Holmgren"
+    ],
+    "s": [
+     0.43593531332607666,
+     0.836301155888785,
+     105,
+     800,
+     268,
+     198,
+     59,
+     32,
+     110
+    ]
+   },
+   "Wonhwa's Wondrous Team": {
+    "gp": 52,
+    "out": [
+     "Joel Embiid",
+     "Paolo Banchero"
+    ],
+    "s": [
+     0.4664393117346147,
+     0.8017751479289941,
+     99,
+     834,
+     263,
+     184,
+     52,
+     23,
+     101
+    ]
+   },
+   "Win Now": {
+    "gp": 64,
+    "out": [
+     "Jaime Jaquez Jr.",
+     "Rudy Gobert"
+    ],
+    "s": [
+     0.4604478090716622,
+     0.7721205186880247,
+     104,
+     1022,
+     339,
+     201,
+     64,
+     31,
+     126
+    ]
+   },
+   "Yeouido Rehabs": {
+    "gp": 64,
+    "out": [
+     "Zach Edey",
+     "Josh Giddey"
+    ],
+    "s": [
+     0.46357774062574614,
+     0.7892092039143085,
+     91,
+     821,
+     363,
+     222,
+     61,
+     32,
+     112
+    ]
+   }
+  },
+  "results": [
+   {
+    "a": "Ogeum tripleS 🎼⭐",
+    "b": "HelloJionHaeon",
+    "cats": [
+     {
+      "c": "FG%",
+      "a": 0.4814867660697723,
+      "b": 0.44735809060218273,
+      "win": "a",
+      "close": false
+     },
+     {
+      "c": "FT%",
+      "a": 0.8132162887100708,
+      "b": 0.8342189160467587,
+      "win": "b",
+      "close": false
+     },
+     {
+      "c": "3PTM",
+      "a": 114,
+      "b": 123,
+      "win": "b",
+      "close": false
+     },
+     {
+      "c": "PTS",
+      "a": 955,
+      "b": 811,
+      "win": "a",
+      "close": false
+     },
+     {
+      "c": "REB",
+      "a": 325,
+      "b": 214,
+      "win": "a",
+      "close": false
+     },
+     {
+      "c": "AST",
+      "a": 191,
+      "b": 174,
+      "win": "a",
+      "close": false
+     },
+     {
+      "c": "ST",
+      "a": 55,
+      "b": 55,
+      "win": "t",
+      "close": true
+     },
+     {
+      "c": "BLK",
+      "a": 51,
+      "b": 24,
+      "win": "a",
+      "close": false
+     },
+     {
+      "c": "TO",
+      "a": 116,
+      "b": 76,
+      "win": "b",
+      "close": false
+     }
+    ],
+    "score": [
+     5,
+     3,
+     1
+    ]
+   },
+   {
+    "a": "Bundang H2H ❤️🍓💙",
+    "b": "SUNG MIN's Fine Team",
+    "cats": [
+     {
+      "c": "FG%",
+      "a": 0.48451890185071494,
+      "b": 0.48441391803154965,
+      "win": "a",
+      "close": true
+     },
+     {
+      "c": "FT%",
+      "a": 0.7952103162419405,
+      "b": 0.7826086956521742,
+      "win": "a",
+      "close": false
+     },
+     {
+      "c": "3PTM",
+      "a": 76,
+      "b": 98,
+      "win": "b",
+      "close": false
+     },
+     {
+      "c": "PTS",
+      "a": 757,
+      "b": 882,
+      "win": "b",
+      "close": false
+     },
+     {
+      "c": "REB",
+      "a": 264,
+      "b": 301,
+      "win": "b",
+      "close": false
+     },
+     {
+      "c": "AST",
+      "a": 224,
+      "b": 193,
+      "win": "a",
+      "close": false
+     },
+     {
+      "c": "ST",
+      "a": 51,
+      "b": 49,
+      "win": "a",
+      "close": true
+     },
+     {
+      "c": "BLK",
+      "a": 34,
+      "b": 35,
+      "win": "b",
+      "close": true
+     },
+     {
+      "c": "TO",
+      "a": 110,
+      "b": 99,
+      "win": "b",
+      "close": false
+     }
+    ],
+    "score": [
+     4,
+     5,
+     0
+    ]
+   },
+   {
+    "a": "DH Boyax",
+    "b": "Gangseo Supersonics",
+    "cats": [
+     {
+      "c": "FG%",
+      "a": 0.4778283115406479,
+      "b": 0.460501662133575,
+      "win": "a",
+      "close": false
+     },
+     {
+      "c": "FT%",
+      "a": 0.7659967659967661,
+      "b": 0.8052689352360042,
+      "win": "b",
+      "close": false
+     },
+     {
+      "c": "3PTM",
+      "a": 86,
+      "b": 108,
+      "win": "b",
+      "close": false
+     },
+     {
+      "c": "PTS",
+      "a": 924,
+      "b": 1052,
+      "win": "b",
+      "close": false
+     },
+     {
+      "c": "REB",
+      "a": 364,
+      "b": 372,
+      "win": "b",
+      "close": true
+     },
+     {
+      "c": "AST",
+      "a": 235,
+      "b": 250,
+      "win": "b",
+      "close": false
+     },
+     {
+      "c": "ST",
+      "a": 71,
+      "b": 58,
+      "win": "a",
+      "close": false
+     },
+     {
+      "c": "BLK",
+      "a": 37,
+      "b": 33,
+      "win": "a",
+      "close": false
+     },
+     {
+      "c": "TO",
+      "a": 107,
+      "b": 138,
+      "win": "a",
+      "close": false
+     }
+    ],
+    "score": [
+     4,
+     5,
+     0
+    ]
+   },
+   {
+    "a": "Jinhwan's Perfect Team",
+    "b": "Midnight",
+    "cats": [
+     {
+      "c": "FG%",
+      "a": 0.46938431735871283,
+      "b": 0.449131723845828,
+      "win": "a",
+      "close": false
+     },
+     {
+      "c": "FT%",
+      "a": 0.8056436271401397,
+      "b": 0.7726601712429878,
+      "win": "a",
+      "close": false
+     },
+     {
+      "c": "3PTM",
+      "a": 115,
+      "b": 83,
+      "win": "a",
+      "close": false
+     },
+     {
+      "c": "PTS",
+      "a": 799,
+      "b": 744,
+      "win": "a",
+      "close": false
+     },
+     {
+      "c": "REB",
+      "a": 229,
+      "b": 275,
+      "win": "b",
+      "close": false
+     },
+     {
+      "c": "AST",
+      "a": 201,
+      "b": 178,
+      "win": "a",
+      "close": false
+     },
+     {
+      "c": "ST",
+      "a": 58,
+      "b": 52,
+      "win": "a",
+      "close": false
+     },
+     {
+      "c": "BLK",
+      "a": 34,
+      "b": 29,
+      "win": "a",
+      "close": false
+     },
+     {
+      "c": "TO",
+      "a": 85,
+      "b": 101,
+      "win": "a",
+      "close": false
+     }
+    ],
+    "score": [
+     8,
+     1,
+     0
+    ]
+   },
+   {
+    "a": "sun's night night",
+    "b": "Te5Te2 daddy",
+    "cats": [
+     {
+      "c": "FG%",
+      "a": 0.46995856353591176,
+      "b": 0.48014822657490736,
+      "win": "b",
+      "close": false
+     },
+     {
+      "c": "FT%",
+      "a": 0.8035654221325264,
+      "b": 0.738345864661654,
+      "win": "a",
+      "close": false
+     },
+     {
+      "c": "3PTM",
+      "a": 70,
+      "b": 80,
+      "win": "b",
+      "close": false
+     },
+     {
+      "c": "PTS",
+      "a": 733,
+      "b": 746,
+      "win": "b",
+      "close": true
+     },
+     {
+      "c": "REB",
+      "a": 283,
+      "b": 303,
+      "win": "b",
+      "close": false
+     },
+     {
+      "c": "AST",
+      "a": 172,
+      "b": 162,
+      "win": "a",
+      "close": false
+     },
+     {
+      "c": "ST",
+      "a": 57,
+      "b": 49,
+      "win": "a",
+      "close": false
+     },
+     {
+      "c": "BLK",
+      "a": 36,
+      "b": 39,
+      "win": "b",
+      "close": true
+     },
+     {
+      "c": "TO",
+      "a": 96,
+      "b": 96,
+      "win": "t",
+      "close": true
+     }
+    ],
+    "score": [
+     3,
+     5,
+     1
+    ]
+   },
+   {
+    "a": "Sunil's Spectacular Team",
+    "b": "Wonhwa's Wondrous Team",
+    "cats": [
+     {
+      "c": "FG%",
+      "a": 0.43593531332607666,
+      "b": 0.4664393117346147,
+      "win": "b",
+      "close": false
+     },
+     {
+      "c": "FT%",
+      "a": 0.836301155888785,
+      "b": 0.8017751479289941,
+      "win": "a",
+      "close": false
+     },
+     {
+      "c": "3PTM",
+      "a": 105,
+      "b": 99,
+      "win": "a",
+      "close": false
+     },
+     {
+      "c": "PTS",
+      "a": 800,
+      "b": 834,
+      "win": "b",
+      "close": true
+     },
+     {
+      "c": "REB",
+      "a": 268,
+      "b": 263,
+      "win": "a",
+      "close": true
+     },
+     {
+      "c": "AST",
+      "a": 198,
+      "b": 184,
+      "win": "a",
+      "close": false
+     },
+     {
+      "c": "ST",
+      "a": 59,
+      "b": 52,
+      "win": "a",
+      "close": false
+     },
+     {
+      "c": "BLK",
+      "a": 32,
+      "b": 23,
+      "win": "a",
+      "close": false
+     },
+     {
+      "c": "TO",
+      "a": 110,
+      "b": 101,
+      "win": "b",
+      "close": false
+     }
+    ],
+    "score": [
+     6,
+     3,
+     0
+    ]
+   },
+   {
+    "a": "Win Now",
+    "b": "Yeouido Rehabs",
+    "cats": [
+     {
+      "c": "FG%",
+      "a": 0.4604478090716622,
+      "b": 0.46357774062574614,
+      "win": "b",
+      "close": true
+     },
+     {
+      "c": "FT%",
+      "a": 0.7721205186880247,
+      "b": 0.7892092039143085,
+      "win": "b",
+      "close": false
+     },
+     {
+      "c": "3PTM",
+      "a": 104,
+      "b": 91,
+      "win": "a",
+      "close": false
+     },
+     {
+      "c": "PTS",
+      "a": 1022,
+      "b": 821,
+      "win": "a",
+      "close": false
+     },
+     {
+      "c": "REB",
+      "a": 339,
+      "b": 363,
+      "win": "b",
+      "close": false
+     },
+     {
+      "c": "AST",
+      "a": 201,
+      "b": 222,
+      "win": "b",
+      "close": false
+     },
+     {
+      "c": "ST",
+      "a": 64,
+      "b": 61,
+      "win": "a",
+      "close": true
+     },
+     {
+      "c": "BLK",
+      "a": 31,
+      "b": 32,
+      "win": "b",
+      "close": true
+     },
+     {
+      "c": "TO",
+      "a": 126,
+      "b": 112,
+      "win": "b",
+      "close": false
+     }
+    ],
+    "score": [
+     3,
+     6,
+     0
+    ]
+   }
+  ]
+ },
+ "collectedLive": true
+}
