@@ -121,6 +121,58 @@ const nextCards = NW ? NW.results.map(r => {
 </article>`;
 }).join('\n') : '';
 
+// 지난 주 예상 vs 실제 (added 2026-11-30 at the user's request): the previous week's data holds the
+// projection for this week (nextWeek). Teams are matched by team id, since names can change between weeks.
+const prevWeek = (() => {
+  const f = path.join(path.dirname(src), `week${d.week - 1}.json`);
+  return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : null;
+})();
+const PW = prevWeek?.nextWeek?.week === d.week ? prevWeek.nextWeek : null;
+const nowName = n => {
+  const id = prevWeek?.teamIds?.[n];
+  return (id != null && Object.keys(d.teamIds || {}).find(k => d.teamIds[k] === id)) || n;
+};
+const sideOf = s => (s === 'a' ? 1 : s === 'b' ? -1 : 0);
+const recap = PW ? PW.results.map(p => {
+  const a = nowName(p.a), b = nowName(p.b);
+  const r = results.find(x => (x.a === a && x.b === b) || (x.a === b && x.b === a));
+  if (!r) return null;
+  const flip = r.a !== a; // keep the projection's a/b order
+  const act = flip ? { w: r.l, l: r.w, t: r.t, res: r.res.map(x => -x) } : r;
+  const [pw, pl, pt] = p.score;
+  const cats = p.cats.map(x => ({ c: x.c, hit: sideOf(x.win) === act.res[C.indexOf(x.c)] }));
+  return { a, b, pw, pl, pt, aw: act.w, al: act.l, at: act.t, winHit: Math.sign(pw - pl) === Math.sign(act.w - act.l), cats };
+}).filter(Boolean) : [];
+const recapHtml = (() => {
+  if (!recap.length) return '';
+  const winHits = recap.filter(x => x.winHit).length;
+  const catHits = recap.reduce((s, x) => s + x.cats.filter(c => c.hit).length, 0);
+  const catTotal = recap.reduce((s, x) => s + x.cats.length, 0);
+  const byCat = C.map(c => ({ c, hit: recap.filter(x => x.cats.find(y => y.c === c)?.hit).length }));
+  const best = Math.max(...byCat.map(x => x.hit)), worst = Math.min(...byCat.map(x => x.hit));
+  const sc = (w, l, t) => `${w}–${l}${t ? `–${t}` : ''}`;
+  const sideCell = (n, won) => `<span class="prof-team">${logo(n, 'logo xs')}<span class="${won ? 'rc-w' : ''}">${esc(n)}</span></span>`;
+  const rows = recap.map(x => {
+    const miss = x.cats.filter(c => !c.hit).map(c => c.c);
+    return `<tr>
+  <td><div class="rc-teams">${sideCell(x.a, x.aw > x.al)}${sideCell(x.b, x.al > x.aw)}</div></td>
+  <td class="num rc-sc">${sc(x.pw, x.pl, x.pt)}</td>
+  <td class="num rc-sc rc-act">${sc(x.aw, x.al, x.at)}</td>
+  <td class="rc-hit ${x.winHit ? 'ok' : 'no'}">${x.winHit ? '적중' : '빗나감'}</td>
+  <td class="num">${x.cats.length - miss.length}/${x.cats.length}${miss.length ? `<small class="rc-miss">틀림: ${miss.join(', ')}</small>` : ''}</td>
+</tr>`;
+  }).join('');
+  return `<section>
+  <h2>지난 주 예상 vs 실제 <small>Week ${d.week - 1} 리포트의 Week ${d.week} 매치업 예상</small></h2>
+  <p class="rc-sum">승자 <b>${recap.length}경기 중 ${winHits}경기</b> 적중 · 카테고리 <b>${catTotal}개 중 ${catHits}개</b> 적중 (계산)</p>
+  <div class="panel scroll"><table class="recap">
+    <thead><tr><th>매치업 <small>실제 승자 굵게</small></th><th class="num">예상</th><th class="num">실제</th><th>승자</th><th class="num">카테고리</th></tr></thead>
+    <tbody>${rows}</tbody></table></div>
+  <p class="note">가장 잘 맞은 카테고리: ${byCat.filter(x => x.hit === best).map(x => x.c).join(', ')} (${recap.length}경기 중 ${best}경기). 가장 안 맞은 카테고리: ${byCat.filter(x => x.hit === worst).map(x => x.c).join(', ')} (${worst}경기). 예상은 Week ${d.week} 첫날 로스터와 선수별 평균으로 계산했고, 그 뒤 영입·부상·출전 시간 변화는 들어 있지 않습니다. 점수는 예상한 팀 순서(왼쪽 팀–오른쪽 팀)로 적었습니다.</p>
+</section>
+`;
+})();
+
 // Games behind (승차) on category W-L-T: ((W_a - W_b) + (L_b - L_a)) / 2; ties count for neither side.
 const wl = rec => rec.split('-').map(Number);
 const gb = (a, b) => { const [wa, la] = wl(a), [wb, lb] = wl(b); return ((wa - wb) + (lb - la)) / 2; };
@@ -328,7 +380,7 @@ const html = `<title>Real Jungle Week ${d.week}</title>
   --bg:#0f1720; --surface:#16212d; --ink:#e6ecf2; --muted:#93a2b2; --line:#2a3949;
   --accent:#f0804a; --win:#5fd39a; --winbg:#173a2a; --court:#2c4a6e; --court2:#0b1522; --rain1:#4a5562; --rain2:#12171d; --track:#5b6878; --seq:#6aa4e8; --seq-ink:#0f1720; color-scheme:dark}
 body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.6}
-.wrap{max-width:860px;margin:0 auto;padding-block:28px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:36px}
+.wrap{max-width:860px;margin:0 auto;padding-block:28px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;grid-template-columns:minmax(0,1fr);gap:36px}
 h1,h2{font-family:var(--display);font-weight:800;letter-spacing:.01em;text-wrap:balance;margin:0;line-height:1.05}
 h1{font-size:clamp(40px,8vw,64px)}
 h2{font-size:26px;text-transform:uppercase;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
@@ -347,6 +399,21 @@ h2 small{font-family:var(--body);font-size:13px;font-weight:400;text-transform:n
 .top3 tr.r1 .t3-rank{color:var(--accent)}
 .t3-rec{font:800 18px var(--display);font-variant-numeric:tabular-nums}
 section{display:grid;gap:14px;min-width:0}
+.rc-sum{margin:0;font-size:16px}
+.rc-sum b{font-weight:600;color:var(--accent)}
+.recap{min-width:560px}
+.recap td{vertical-align:middle}
+.recap thead th small{display:inline;margin-left:4px;font-weight:400;font-size:11px;text-transform:none;letter-spacing:0}
+.rc-teams{display:grid;gap:4px}
+.rc-teams .prof-team span{color:var(--muted)}
+.rc-teams .prof-team span.rc-w{color:var(--ink);font-weight:600}
+.rc-sc{font:800 20px var(--display);color:var(--muted)}
+.rc-sc.rc-act{color:var(--ink)}
+.rc-hit{font-weight:600;white-space:nowrap}
+.rc-hit.ok{color:var(--win)}
+.rc-hit.no{color:var(--accent)}
+.rc-miss{display:block;font-size:12px;color:var(--muted);white-space:normal}
+@media (max-width:560px){.recap{min-width:0}.recap th,.recap td{padding:7px 6px}.recap thead th small{display:none}.rc-teams .prof-team{font-size:13px}.rc-teams .logo.xs{display:none}.rc-sc{font-size:17px}}
 .matches{display:grid;gap:10px}
 .match{background:var(--surface);border:1px solid var(--line);border-radius:6px;min-width:0}
 .match header{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;padding:12px 14px}
@@ -409,7 +476,7 @@ td small,th small{display:block;color:var(--muted);font-size:12px;font-weight:40
 .mvp-mark{position:absolute;top:10px;left:10px;width:34px;height:34px;border-radius:50%;background-size:cover;background-position:center;border:2px solid rgba(255,255,255,.85);z-index:1}
 .mvp-score{position:absolute;right:12px;bottom:8px;z-index:1;font:800 30px var(--display);color:#fff;font-variant-numeric:tabular-nums;text-shadow:0 1px 6px rgba(0,0,0,.4)}
 .mvp-body{padding:12px 14px;display:grid;gap:4px;min-width:0}
-.bump-wrap{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:12px 8px 8px}
+.bump-wrap{margin:0;min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:12px 8px 8px}
 .bump-wrap figcaption{font-weight:600;padding:0 8px 4px;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}
 .bump-wrap figcaption small{font-weight:400;font-size:12px;color:var(--muted)}
 .bump{display:block;width:100%;min-width:560px;height:auto;font-family:var(--body)}
@@ -501,6 +568,7 @@ ${logoCss()}
   <p class="meta"><b>잠정 결과:</b> 점수는 ${esc(d.asOf)} KST 기준이며 Yahoo가 결과를 확정하기 전에 바뀔 수 있습니다. 순위 기록은 Week ${d.week - 1} 기록에 이번 주 현재 점수를 더한 잠정치입니다 (계산).</p>` : ''}
 </div>
 
+${recapHtml}
 <section class="top3-wrap">${top3Table}</section>
 
 <section>
